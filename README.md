@@ -1,100 +1,39 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8957e5&height=220&text=APT-Lucky&fontColor=ffffff&fontSize=60&animation=fadeIn&fontAlignY=38&desc=Game%20Dev%20%7C%20Cheat%20Dev%20%7C%20Pentester%20%7C%20Reverse%20Engineer&descAlignY=60&descSize=18&descColor=c9a7f5" />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=8957E5&center=true&vCenter=true&width=750&lines=making+Riftbound+in+UE5;cheat+dev+%7C+kernel+drivers+%7C+AC+research;pentesting+%26+red+team;reversing+binaries+and+malware;mostly+C%2B%2B+and+low-level+stuff" alt="Typing SVG" />
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=APT-Lucky&label=Profile+views&color=8957e5&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/APT-Lucky?label=Followers&style=flat-square&color=8957e5" alt="Followers" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Lucky: game development, reverse engineering, security" src="./assets/header-light.svg" width="100%">
+</picture>
 </p>
 
----
+I make games and take software apart to see how it works, mostly in C++, C# and C.
 
-<p align="center">
-  <img src="./assets/terminal.svg" alt="Terminal" />
-</p>
+### What I work on
 
----
+**Games.** Gameplay code, shaders and tools in Unity and Unreal Engine 5.
 
-### Currently Building
+**Reverse engineering.** Windows binaries and game clients, anti-cheat research, kernel drivers. Usually in IDA Pro, Ghidra, x64dbg or dnSpy.
 
-<p align="center">
-  <img src="./assets/riftbound-card.svg" alt="Riftbound" />
-</p>
+**Security.** Pentesting and red-team tooling, with Burp Suite, Metasploit, Wireshark and Kali.
 
----
+**Apps and tools.** Native Swift apps for macOS and iOS, plus desktop and web tools in C#, Python and JavaScript.
 
-### Languages
+Most of these projects live in private repositories.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,rust,powershell&theme=dark&perline=6" />
-</p>
+### Stack
 
-### Game Dev
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpy%2Cswift%2Cjs%2Cts%2Crust%2Cgo%2Cpowershell&theme=dark">
+  <img alt="C, C++, C#, Python, Swift, JavaScript, TypeScript, Rust, Go, PowerShell" src="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpy%2Cswift%2Cjs%2Cts%2Crust%2Cgo%2Cpowershell&theme=light">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity%2Cunreal%2Cblender%2Cnodejs%2Cgit%2Clinux&theme=dark">
+  <img alt="Unity, Unreal Engine, Blender, Node.js, Git, Linux" src="https://skillicons.dev/icons?i=unity%2Cunreal%2Cblender%2Cnodejs%2Cgit%2Clinux&theme=light">
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=unreal,unity,blender,nodejs,git&theme=dark&perline=6" />
-</p>
+### Activity
 
-### Security & Reversing
-
-<p align="center">
-  <img src="https://img.shields.io/badge/IDA_Pro-4B0082?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/x64dbg-1A1A2E?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra-CC0000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/dnSpy-6A0DAD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" alt="Lucky's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=APT-Lucky&show_icons=true&hide_border=true&theme=tokyonight&title_color=8957e5&icon_color=8957e5" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=APT-Lucky&layout=compact&hide_border=true&theme=tokyonight&title_color=8957e5" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=APT-Lucky&theme=tokyonight&hide_border=true&ring=8957e5&fire=8957e5&currStreakLabel=8957e5" alt="Streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=APT-Lucky&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=APT-Lucky&theme=tokyonight" alt="Repos per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=APT-Lucky&theme=tokyonight" alt="Commits per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=APT-Lucky&theme=tokyonight&utcOffset=2" alt="Productive time" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=APT-Lucky&theme=tokyo-night&hide_border=true&color=8957e5&line=8957e5&point=ffffff" alt="Activity graph" />
-</p>
-
----
-
-<p align="center">
-  <img src="./assets/matrix.svg" alt="Matrix" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/APT-Lucky/APT-Lucky/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8957e5&height=120&section=footer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/APT-Lucky/APT-Lucky/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph of the last year" src="https://raw.githubusercontent.com/APT-Lucky/APT-Lucky/output/github-contribution-grid-snake.svg">
+</picture>
